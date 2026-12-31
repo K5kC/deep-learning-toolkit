@@ -24,12 +24,19 @@ model to download.
 | [cnn-calculator/](cnn-calculator/) | See the output size, parameters and memory of every layer |
 | [fool-a-network/](fool-a-network/) | Change a picture a little so that a network reads it wrongly |
 
+### Graphs
+
+| Folder | What you can do |
+|---|---|
+| [tiny-gnn/](tiny-gnn/) | Find out who goes where when a karate club splits |
+
 ### Transformers and generative models
 
 | Folder | What you can do |
 |---|---|
 | [tiny-transformer/](tiny-transformer/) | Train a complete transformer, then take a part away |
 | [tiny-diffusion/](tiny-diffusion/) | Turn random dots into a shape, step by step |
+| [tiny-video/](tiny-video/) | Make a ball roll, frame by frame or as one clip |
 
 ---
 
