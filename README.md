@@ -13,6 +13,7 @@ model to download.
 
 | Folder | What you can do |
 |---|---|
+| [first-network/](first-network/) | Train your first PyTorch network to read digits |
 | [skip-connections/](skip-connections/) | Train a deep network with and without skip connections |
 | [transfer-learning/](transfer-learning/) | Reuse what a network learned from some digits to read others |
 | [tiny-lora/](tiny-lora/) | Teach a trained network something new with a small add-on |
